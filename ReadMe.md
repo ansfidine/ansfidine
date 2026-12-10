@@ -1,5 +1,5 @@
 # 💫 About Me:
-Results-driven engineer specializing in Microsoft Cloud ecosystems — from Exchange Online and Azure AD to custom .NET applications. Combining deep technical expertise with strong communication skills to deliver reliable, scalable solutions for enterprise clients.
+IT Manager and Software Engineer specializing in enterprise IT, SAP S/4HANA (SD), Microsoft Cloud, Power Platform, and AI-driven automation. Passionate about software architecture, cybersecurity, digital transformation, and building secure, scalable solutions that bridge technology and business needs.
 
 
 ## 🌐 Socials:
