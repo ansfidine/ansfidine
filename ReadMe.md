@@ -46,7 +46,7 @@ designed to solve meaningful problems.
 
 | Project | Description | Status |
 | :--- | :--- | :--- |
-| **DevBridge AI** | A unified development workspace connecting AI assistants and coding agents for intelligent software engineering. | In development |
+| **DevBridgeAI** | A unified development workspace connecting AI assistants and coding agents for intelligent software engineering. | In development |
 | **[E Language](https://github.com/ansfidine/E-Language)** | A bilingual French and English, C-inspired programming language designed to make programming more accessible. | Pre-alpha |
 | **WoDrive AI** | An intelligent driving education platform combining structured learning, adaptive assessments and AI-powered assistance. | In development |
 
