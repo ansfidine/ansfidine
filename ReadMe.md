@@ -151,6 +151,17 @@ maintaining open-source projects, and exploring new technologies.
   </a>
 </p>
 
+
+<p align="center">
+  <a href="./Alipay.JPG">
+    <img src="https://img.shields.io/badge/Alipay-1677FF?style=for-the-badge&logo=alipay&logoColor=white" alt="Alipay"/>
+  </a>
+  <a href="./WechatPay.JPG">
+    <img src="https://img.shields.io/badge/WeChat_Pay-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Pay"/>
+  </a>
+</p>
+
+
 ---
 
 <p align="center">
