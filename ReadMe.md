@@ -132,7 +132,7 @@ designed to solve meaningful problems.
   <a href="https://fb.com/ansfidine">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
-  <a href="https://www.youtube.com/c/ansfidine">
+  <a href="https://www.youtube.com/@ansfidine">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
 </p>
