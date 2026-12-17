@@ -1,5 +1,11 @@
 # 💫 About Me:
-Software Engineer specializing in enterprise IT, SAP S/4HANA (SD), Microsoft Cloud, Power Platform, and AI-driven automation. Passionate about software architecture, cybersecurity, digital transformation, and building secure, scalable solutions that bridge technology and business needs.
+IT Manager by profession, Software Engineer by passion.
+
+Building intelligent software, exploring AI-driven automation, designing scalable architectures, and contributing to open-source innovation.
+
+Experienced in SAP SD, Microsoft Cloud, Power Platform, and enterprise IT, with a strong interest in cybersecurity and emerging technologies.
+
+Driven by curiosity. Building for the future.
 
 
 ## 🌐 Socials:
