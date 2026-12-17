@@ -145,21 +145,19 @@ open-source technology, consider supporting my work.
 Your support helps me continue developing innovative software, 
 maintaining open-source projects, and exploring new technologies.
 
+
 <p align="center">
   <a href="https://www.buymeacoffee.com/ansfidine">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee"/>
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="180" height="50" alt="Buy Me a Coffee"/>
   </a>
-</p>
-
-
-<p align="center">
   <a href="./Alipay.JPG">
-    <img src="https://img.shields.io/badge/Alipay-1677FF?style=for-the-badge&logo=alipay&logoColor=white" alt="Alipay"/>
+    <img src="https://img.shields.io/badge/Alipay-1677FF?style=for-the-badge&logo=alipay&logoColor=white" width="180" height="50" alt="Alipay"/>
   </a>
   <a href="./WechatPay.JPG">
-    <img src="https://img.shields.io/badge/WeChat_Pay-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Pay"/>
+    <img src="https://img.shields.io/badge/WeChat_Pay-07C160?style=for-the-badge&logo=wechat&logoColor=white" width="180" height="50" alt="WeChat Pay"/>
   </a>
 </p>
+
 
 
 ---
