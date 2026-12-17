@@ -126,7 +126,7 @@ designed to solve meaningful problems.
   <a href="https://instagram.com/ansfidine_youssouf">
     <img src="https://skillicons.dev/icons?i=instagram" width="40" alt="Instagram"/>
   </a>
-  <a href="https://stackoverflow.com/users/ansfidine">
+  <a href="https://stackoverflow.com/users/10600812/ansfidine">
     <img src="https://skillicons.dev/icons?i=stackoverflow" width="40" alt="Stack Overflow"/>
   </a>
   <a href="https://fb.com/ansfidine">
