@@ -1,10 +1,7 @@
 # 💫 About Me:
 IT Manager by profession, Software Engineer by passion.
-
 Building intelligent software, exploring AI-driven automation, designing scalable architectures, and contributing to open-source innovation.
-
 Experienced in SAP SD, Microsoft Cloud, Power Platform, and enterprise IT, with a strong interest in cybersecurity and emerging technologies.
-
 Driven by curiosity. Building for the future.
 
 
