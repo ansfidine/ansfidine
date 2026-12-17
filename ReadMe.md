@@ -1,27 +1,162 @@
-# 💫 About Me:
-IT Manager by profession, Software Engineer by passion.
-Building intelligent software, exploring AI-driven automation, designing scalable architectures, and contributing to open-source innovation.
-Experienced in SAP SD, Microsoft Cloud, Power Platform, and enterprise IT, with a strong interest in cybersecurity and emerging technologies.
-Driven by curiosity. Building for the future.
 
+<h1 align="center">Ansfidine Youssouf</h1>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/ansfidine) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/ansfidine_youssouf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/ansfidine) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@ansfidine) 
+<h3 align="center">
+IT Manager | Software Engineer | Open-Source Developer
+</h3>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ansfidine&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ansfidine&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ansfidine&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+Enterprise IT · Software Architecture · Cybersecurity · AI & Automation
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ansfidine&limit=5&theme=default&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://www.ansfidine.com">
+    <img src="https://img.shields.io/badge/Portfolio-24292e?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://linkedin.com/in/ansfidine">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:ansfidine@hotmail.fr">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ansfidine&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ansfidine&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+**IT Manager by profession. Software Engineer by passion.**
+
+Originally from the Comoros Islands, I am passionate about 
+building intelligent software, designing scalable architectures, 
+and contributing to open-source innovation.
+
+My professional experience spans enterprise IT, SAP SD, 
+Microsoft Cloud, Power Platform, and software development, 
+with a strong interest in cybersecurity, artificial intelligence 
+and digital transformation.
+
+I believe technology should be accessible, reliable, and 
+designed to solve meaningful problems.
+
+> Driven by curiosity. Building for the future.
+
+## Featured Projects
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| **DevBridge AI** | A unified development workspace connecting AI assistants and coding agents for intelligent software engineering. | In development |
+| **[E Language](https://github.com/ansfidine/E-Language)** | A bilingual French and English, C-inspired programming language designed to make programming more accessible. | Pre-alpha |
+| **WoDrive AI** | An intelligent driving education platform combining structured learning, adaptive assessments and AI-powered assistance. | In development |
+
+## Technical Expertise
+
+### Enterprise Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/SAP_SD-0FAAFF?style=flat-square&logo=sap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Power_Platform-742774?style=flat-square"/>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
+</p>
+
+### Programming & Software Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cs,python,java,kotlin,swift,dotnet,nodejs,react,html,css,androidstudio&perline=12" alt="Programming and development technologies"/>
+</p>
+
+### Cloud, Infrastructure & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,docker,linux,bash,git,github,windows&perline=12" alt="Infrastructure and DevOps technologies"/>
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=12" alt="Databases"/>
+  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="48" height="48" alt="SQL Server"/>
+</p>
+
+### Design & Hardware
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd,arduino&perline=12" alt="Design and hardware tools"/>
+</p>
+
+## Current Focus
+
+- Multi-agent AI orchestration and AI-powered development
+- Programming language design and compiler engineering
+- Enterprise application architecture and integration
+- Cybersecurity and intelligent automation
+- Open-source software development
+
+## GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ansfidine&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ansfidine&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages"/>
+</p>
+
+<p align="center">
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=ansfidine&theme=transparent&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+<details>
+  <summary>GitHub Achievements</summary>
+  <br/>
+  <p align="center">
+    <img src="https://github-profile-trophy.vercel.app/?username=ansfidine&theme=flat&no-frame=true&column=6" alt="GitHub Achievements"/>
+  </p>
+</details>
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/ansfidine">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
+  </a>
+  <a href="https://twitter.com/ansfidine">
+    <img src="https://skillicons.dev/icons?i=twitter" width="40" alt="X"/>
+  </a>
+  <a href="https://instagram.com/ansfidine_youssouf">
+    <img src="https://skillicons.dev/icons?i=instagram" width="40" alt="Instagram"/>
+  </a>
+  <a href="https://stackoverflow.com/users/ansfidine">
+    <img src="https://skillicons.dev/icons?i=stackoverflow" width="40" alt="Stack Overflow"/>
+  </a>
+  <a href="https://fb.com/ansfidine">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+  </a>
+  <a href="https://www.youtube.com/c/ansfidine">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+</p>
+
+## Support My Work
+
+If you find my projects useful or believe in my vision for 
+open-source technology, consider supporting my work.
+
+Your support helps me continue developing innovative software, 
+maintaining open-source projects, and exploring new technologies.
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/ansfidine">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Engineering solutions. Exploring possibilities. Building tomorrow.</b>
+</p>
+
+<p align="center">
+  <sub>Designed and maintained by Ansfidine Youssouf.</sub>
+</p>
