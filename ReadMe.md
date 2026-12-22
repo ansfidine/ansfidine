@@ -2,7 +2,7 @@
 <h1 align="center">Ansfidine Youssouf</h1>
 
 <h3 align="center">
-IT Manager | Former Microsoft 365 Support Engineer | Software Engineer | Open-Source Developer 
+Former Microsoft 365 Support Engineer | Software Engineer | Open-Source Developer 
 </h3>
 
 <p align="center">
