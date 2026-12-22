@@ -26,7 +26,7 @@ Enterprise IT · Software Architecture · Cybersecurity · AI & Automation
 
 ## About Me
 
-**IT Manager by profession. Software Engineer by passion.**
+**Software Engineer by passion.**
 
 Originally from the Comoros Islands, I am passionate about 
 building intelligent software, designing scalable architectures, 
